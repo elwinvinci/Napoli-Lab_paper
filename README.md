@@ -4,6 +4,8 @@
 
 ## 法线场理论（Theory of Normal Field）
 
+El-Vin 编撰　·　GPT-6.3 Astra 修订　·　Napoli-Lab
+
 **引言与 A 章修订稿**　[在线阅读](ToNF/法线场理论（前言与A章修订稿）-Napoli-Lab.pdf)　[下载 PDF](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/法线场理论（前言与A章修订稿）-Napoli-Lab.pdf)　共 44 页
 
 斜塔与实体碰撞时，实体若受到斜塔的法向冲量，这个冲量的方向如何？为回答这一问题，本章从碰撞检测讲起，分析斜塔夹具的创建过程，以及游戏怎样选取参考边、裁剪入射边、确定接触法线，最后以右塔与拿坡里鼠为例，讲解一个法线场的构造过程。
