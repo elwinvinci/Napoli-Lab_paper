@@ -8,12 +8,12 @@ El-Vin 编撰　·　GPT-6.3 Astra 修订　·　Napoli-Lab
 
 | 研究材料 | 内容 | 阅读与下载 |
 |:---|:---|:---|
-| [《法线场理论》2026 年稿](ToNF/ToNF-2026.pdf) | 引言及 A、B、C 章，共 47 页 | [下载文章](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/ToNF-2026.pdf) |
+| [《法线场理论》2026 年稿](ToNF/ToNF-2026.pdf) | 引言及 A、B、C 章，共 48 页 | [下载文章](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/ToNF-2026.pdf) |
 | [《法线场辞典》307 版](ToNF/ToNF-Atlas-307.pdf) | 方向法与五类实体，共 730 页 | [下载辞典，约 98 MB](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/ToNF-Atlas-307.pdf) |
 
 以拿坡里鼠与右塔为例，保持两者的位置与转角不变，只改变碰撞代理编号的大小关系，视觉接触法线会发生怎样的变化？
 
-[文章](ToNF/ToNF-2026.pdf)第 41–43 页讲解如何构造一个法线场，第 46–47 页说明哪些条件决定一个法线场，以及如何查得某一位置的视觉接触法线。两种编号顺序下的法线场可对照[辞典](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/ToNF-Atlas-307.pdf)封面和第 75 页。文章末页的《法线场辞典》和辞典封面的“配套文章”可互相跳转。
+[文章](ToNF/ToNF-2026.pdf)第 41–43 页讲解如何构造一个法线场，第 46 页给出法线场的定义和场因子，第 47 页对照电场与法线场，第 48 页说明如何用法线场函数查得某一位置的视觉接触法线。两种编号顺序下的法线场可对照[辞典](https://github.com/elwinvinci/Napoli-Lab_paper/raw/refs/heads/main/ToNF/ToNF-Atlas-307.pdf)封面和第 75 页。文章末页的《法线场辞典》和辞典封面的“配套文章”可互相跳转。
 
 ### 《法线场理论》目录
 
@@ -31,7 +31,7 @@ El-Vin 编撰　·　GPT-6.3 Astra 修订　·　Napoli-Lab
 | 2.1 | 质量与转动惯量 | 44 |
 | 2.2 | 刚体与实体 | 45 |
 | 3.1 | 法线场与场因子 | 46 |
-| 3.2 | 法线场函数 | 47 |
+| 3.2 | 法线场函数 | 48 |
 
 ### 《法线场辞典》查阅指引
 
